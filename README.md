@@ -1,3 +1,7 @@
+![SMART ENERGY — DATABASE SYSTEMS](portfolio-media/jvp-header.svg)
+
+> Academic database management project.
+
 # Smart Energy Platform — DBMS Project
 
 **Database Management System Project** — College project demonstrating database design, schema, relationships, and SQL operations for an energy management platform.
